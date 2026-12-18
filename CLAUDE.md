@@ -333,3 +333,6 @@ Sitewide primary CTA: **"Discuss a training need"** → `/contact`. The header h
 18. Whether to keep the "5 Tips" lead magnet and the capability-statement PDF.
 19. Social links.
 20. FAQ answers.
+
+## Delegation
+When handing work to a subagent, use the `worker` agent instead of `fork`, unless the task needs this conversation's full context.
